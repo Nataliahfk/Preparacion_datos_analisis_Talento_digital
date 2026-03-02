@@ -1,0 +1,9 @@
+producto,cantidad,precio_unitario,fecha,vendedor
+Mouse,2,15000,2023-07-20,Ana
+Teclado,1,20000,2023-07-18,Luis
+Monitor,1,100000,2023-07-22,Carlos
+Mouse,3,15000,2023-07-19,Ana
+Teclado,2,20000,2023-07-18,Luis
+Monitor,1,100000,2023-07-23,Carlos
+Audífonos,5,12000,2023-07-21,Luis
+Webcam,2,30000,2023-07-22,Ana

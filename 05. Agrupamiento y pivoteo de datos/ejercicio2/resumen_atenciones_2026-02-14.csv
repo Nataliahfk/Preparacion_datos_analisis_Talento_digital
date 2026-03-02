@@ -1,0 +1,7 @@
+﻿Centro,TipoConsulta,sum,mean,count
+Clínica Centro,Especialista,70,70.0,1
+Clínica Centro,General,110,110.0,1
+Clínica Norte,Especialista,80,80.0,1
+Clínica Norte,General,250,125.0,2
+Clínica Sur,Especialista,175,87.5,2
+Clínica Sur,General,100,100.0,1

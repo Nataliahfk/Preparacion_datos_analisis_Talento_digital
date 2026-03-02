@@ -1,0 +1,9 @@
+cliente_id,nombre,region,compras,frecuencia_contacto
+1,Ana,Norte,5,alta
+2,Luis,Centro,3,media
+3,Carlos,Sur,4,baja
+4,Beatriz,Centro,2,media
+5,Pedro,Norte,1,
+3,Carlos,Sur,4,baja
+6,Laura,Centro,3,media
+7,Luis,Centro,3,media

@@ -1,0 +1,5 @@
+id_producto,nombre_producto,id_proveedor,nombre_proveedor
+101,Mouse,1.0,Logitech
+102,Teclado,2.0,Microsoft
+103,Monitor,2.0,Microsoft
+104,Notebook,,
